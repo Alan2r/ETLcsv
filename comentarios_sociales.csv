@@ -1,0 +1,3 @@
+id_comentario,id_cliente,id_producto,id_fuente,fecha_comentario,texto_comentario
+1,3,101,1,2024-05-12,"Amo mi nuevo Galaxy, la camara es increible!"
+2,4,103,1,2024-05-13,"Los auriculares son comodos y tienen buen sonido."

@@ -1,0 +1,3 @@
+id_resena,id_cliente,id_producto,id_fuente,fecha_resena,calificacion,titulo_resena,texto_resena
+1,1,102,2,2024-05-14,4,"Muy buena laptop","Rapida y eficiente para el trabajo."
+2,2,104,2,2024-05-15,5,"Excelente producto","Relacion calidad-precio inmejorable, la bateria dura mucho."
