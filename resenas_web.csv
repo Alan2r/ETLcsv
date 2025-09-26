@@ -1,3 +1,5 @@
 id_resena,id_cliente,id_producto,id_fuente,fecha_resena,calificacion,titulo_resena,texto_resena
 1,1,102,2,2024-05-14,4,"Muy buena laptop","Rapida y eficiente para el trabajo."
 2,2,104,2,2024-05-15,5,"Excelente producto","Relacion calidad-precio inmejorable, la bateria dura mucho."
+3,3,101,2,2024-05-16,5,"Excelente teléfono","La cámara es impresionante y la interfaz muy fluida."
+4,4,103,2,2024-05-17,5,"Muy buenos audífonos.","El sonido es claro y los bajos se sienten potentes."
